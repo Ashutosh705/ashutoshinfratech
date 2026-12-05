@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield / Engineering Plate -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#navyGrad)"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#334155" stroke-width="1.5"/>
+  <!-- Architectural A-Frame / Bridge Truss (Civil) -->
+  <path d="M16 49L29.5 15H34.5L48 49H40.5L32 26.5L23.5 49H16Z" fill="#FFFFFF"/>
+  <!-- Structural Crossbar / Highway Deck (Amber) -->
+  <path d="M21 38.5H43L45 43.5H19L21 38.5Z" fill="url(#goldGrad)"/>
+  <!-- Digital Tech Node & Signal Link (Teal) -->
+  <circle cx="32" cy="13.5" r="3" fill="#14B8A6"/>
+  <path d="M23 19.5C25.5 16.5 28.6 15 32 15C35.4 15 38.5 16.5 41 19.5" stroke="#14B8A6" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="19" cy="49" r="2.2" fill="#14B8A6"/>
+  <circle cx="45" cy="49" r="2.2" fill="#14B8A6"/>
+</svg>

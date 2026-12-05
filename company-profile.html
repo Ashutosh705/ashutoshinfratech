@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Profile | Ashutosh Infra &amp; Tech Solutions</title>
+  <meta name="description" content="Official Corporate Capability Statement &amp; Company Profile of Ashutosh Infra &amp; Tech Solutions — Civil Infrastructure Contracting &amp; Government IT/Digital Solutions across Bihar." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <style>
+    :root {
+      --navy-950: #091020;
+      --navy-900: #0F172A;
+      --navy-800: #1E3A8A;
+      --teal-600: #0D9488;
+      --amber-600: #D97706;
+      --slate-50: #F8FAFC;
+      --slate-100: #F1F5F9;
+      --slate-200: #E2E8F0;
+      --slate-600: #475569;
+      --slate-700: #334155;
+      --slate-900: #0F172A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      color: var(--slate-900);
+      background: #E2E8F0;
+      line-height: 1.55;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--navy-900);
+      color: #fff;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.25);
+    }
+    .toolbar-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 18px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-primary { background: var(--amber-600); color: #fff; }
+    .btn-outline { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.3); }
+    .sheet {
+      max-width: 920px;
+      margin: 28px auto;
+      background: #fff;
+      box-shadow: 0 12px 40px rgba(15, 23, 42, 0.14);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .cover-header {
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-800) 100%);
+      color: #fff;
+      padding: 36px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      border-bottom: 4px solid var(--amber-600);
+    }
+    .brand { display: flex; align-items: center; gap: 16px; }
+    .brand img { width: 56px; height: 56px; flex-shrink: 0; }
+    .brand h1 { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+    .brand p { font-size: 13px; color: #CBD5E1; margin-top: 3px; }
+    .doc-tag {
+      text-align: right;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #FCD34D;
+      font-weight: 700;
+    }
+    .doc-tag span { display: block; color: #E2E8F0; font-weight: 500; margin-top: 4px; text-transform: none; letter-spacing: 0; }
+    .content { padding: 34px 40px; }
+    .section { margin-bottom: 28px; }
+    .section-title {
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--navy-800);
+      border-bottom: 2px solid var(--slate-200);
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+    .lead { font-size: 14.5px; color: var(--slate-700); margin-bottom: 14px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .card {
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: 8px;
+      padding: 16px 18px;
+    }
+    .card h3 { font-size: 15px; color: var(--navy-900); margin-bottom: 8px; display: flex; align-items: center; justify-content: space-between; }
+    .pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+    .pill-amber { background: #FEF3C7; color: #92400E; }
+    .pill-teal { background: #CCFBF1; color: #115E59; }
+    .card ul { padding-left: 18px; font-size: 13.5px; color: var(--slate-700); }
+    .card li { margin-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { border: 1px solid var(--slate-200); padding: 9px 12px; text-align: left; }
+    th { background: var(--slate-100); color: var(--navy-900); font-weight: 600; }
+    .status-badge {
+      display: inline-block;
+      background: #EFF6FF;
+      color: #1E40AF;
+      border: 1px solid #BFDBFE;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+    .footer-band {
+      background: var(--slate-100);
+      border-top: 1px solid var(--slate-200);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--slate-600);
+    }
+    @media (max-width: 720px) {
+      .cover-header { flex-direction: column; align-items: flex-start; padding: 26px 22px; }
+      .doc-tag { text-align: left; }
+      .content { padding: 24px 22px; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .footer-band { padding: 18px 22px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .toolbar { display: none; }
+      .sheet { margin: 0; box-shadow: none; border-radius: 0; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div><strong>Corporate Capability Statement</strong> &mdash; Ready to Save as PDF or Print</div>
+    <div class="toolbar-actions">
+      <a href="index.html" class="btn btn-outline">&larr; Back to Website</a>
+      <a href="assets/Ashutosh-Infra-Tech-Company-Profile.pdf" download="Ashutosh-Infra-Tech-Company-Profile.pdf" class="btn btn-outline">Download PDF</a>
+      <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <header class="cover-header">
+      <div class="brand">
+        <img src="assets/images/logo.svg" alt="Ashutosh Infra &amp; Tech Solutions Logo" />
+        <div>
+          <h1>Ashutosh Infra &amp; Tech Solutions</h1>
+          <p>Civil Infrastructure Contracting &bull; Government IT &amp; Surveillance Solutions</p>
+        </div>
+      </div>
+      <div class="doc-tag">
+        Company Profile
+        <span>Operational Coverage: Across Bihar</span>
+      </div>
+    </header>
+
+    <div class="content">
+      <section class="section">
+        <h2 class="section-title">1. Corporate Overview</h2>
+        <p class="lead">
+          <strong>Ashutosh Infra &amp; Tech Solutions</strong> was established to strengthen public and private infrastructure through modern engineering discipline and transparent project execution. From rural and urban road construction to digital modernization and IT procurement for government institutions, we provide reliable end-to-end delivery tailored to Works Departments (RWD, BCD, WRD), GeM buyers, Class-I contractors, and institutional partners.
+        </p>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Our Mission</h3>
+            <p style="font-size:13.5px;color:#334155;">Delivering high-durability civil works and compliant digital systems on strict timelines, with zero-compromise quality assurance and transparent billing.</p>
+          </div>
+          <div class="card">
+            <h3>Our Vision</h3>
+            <p style="font-size:13.5px;color:#334155;">To be recognized across Bihar as a dependable dual-domain infra-tech contracting enterprise bridging physical engineering and smart institutional technology.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">2. Core Service Divisions</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Division A: Civil &amp; Infrastructure <span class="pill pill-amber">Civil Works</span></h3>
+            <ul>
+              <li><strong>Road &amp; Highway Works:</strong> Rural roads (PCC &amp; Bituminous), approach roads, and graded earthwork.</li>
+              <li><strong>Drainage &amp; Culverts:</strong> RCC stormwater drains, box culverts, puliya, and water-logging prevention structures.</li>
+              <li><strong>Building Construction:</strong> Government buildings (Sarkari Bhawan), boundary walls, community halls, and structural renovation works.</li>
+              <li><strong>Sub-Contracting &amp; Material Supply:</strong> Piece-rate execution and reliable construction material supply for Class-I contractors.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Division B: IT &amp; Digital Infra <span class="pill pill-teal">IT &amp; Tech</span></h3>
+            <ul>
+              <li><strong>Government IT Procurement (GeM):</strong> Desktops, laptops, printers, biometric devices, and smart classroom equipment supply.</li>
+              <li><strong>CCTV &amp; Surveillance Systems:</strong> High-definition IP cameras, NVR setups, and institutional security monitoring.</li>
+              <li><strong>Enterprise Networking:</strong> Structured LAN/WAN cabling, campus Wi-Fi setup, and server room infrastructure.</li>
+              <li><strong>Web &amp; Portal Maintenance:</strong> Institutional website development, Annual Maintenance Contracts (AMC), and technical support.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">3. Registrations, Licenses &amp; Compliance Matrix</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Registration / Compliance Category</th>
+              <th>Applicable Authority / Standard</th>
+              <th>Current Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Udyam (MSME) Registered Enterprise</td>
+              <td>Ministry of MSME, Govt. of India</td>
+              <td><span class="status-badge">Registered / Under Process</span></td>
+            </tr>
+            <tr>
+              <td>GST Compliant Entity</td>
+              <td>Goods &amp; Services Tax Network (GSTIN)</td>
+              <td><span class="status-badge">Registered / Under Process</span></td>
+            </tr>
+            <tr>
+              <td>GeM Registered Seller</td>
+              <td>Government e-Marketplace (GeM)</td>
+              <td><span class="status-badge">Registered / Under Process</span></td>
+            </tr>
+            <tr>
+              <td>State Works Departments Enlistment</td>
+              <td>RWD / BCD / WRD, Govt. of Bihar</td>
+              <td><span class="status-badge">Registered / Under Process</span></td>
+            </tr>
+            <tr>
+              <td>ISO Quality Management Compliance</td>
+              <td>ISO 9001 Quality Standards (Future Ready)</td>
+              <td><span class="status-badge">Registered / Under Process</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="section" style="margin-bottom:0;">
+        <h2 class="section-title">4. Operational Footprint &amp; Contact Information</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Offices &amp; Operational Districts</h3>
+            <p style="font-size:13.5px;color:#334155;margin-bottom:6px;"><strong>Head Office:</strong> Kurtha, District Arwal, Bihar - 804421</p>
+            <p style="font-size:13.5px;color:#334155;margin-bottom:6px;"><strong>Regional Operations:</strong> Patna (Bihar)</p>
+            <p style="font-size:13.5px;color:#334155;"><strong>Active Network:</strong> Arwal, Jehanabad, Patna, Gaya (Gayaji) &amp; across Bihar</p>
+          </div>
+          <div class="card">
+            <h3>Official Communication</h3>
+            <p style="font-size:13.5px;color:#334155;margin-bottom:6px;"><strong>Contact Person:</strong> Ashutosh Kumar</p>
+            <p style="font-size:13.5px;color:#334155;margin-bottom:6px;"><strong>Phone / WhatsApp:</strong> <a href="tel:+919334534984" style="color:#1E3A8A;text-decoration:none;font-weight:600;">+91-9334534984</a></p>
+            <p style="font-size:13.5px;color:#334155;margin-bottom:6px;"><strong>Official Email:</strong> info@ashutoshinfratech.in</p>
+            <p style="font-size:13.5px;color:#334155;"><strong>Web Portal:</strong> https://ashutoshinfratech.in</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="footer-band">
+      <span>&copy; 2026 Ashutosh Infra &amp; Tech Solutions. All Rights Reserved.</span>
+      <span>Civil Infrastructure Contracting &bull; GeM IT Supply &bull; Bihar</span>
+    </footer>
+  </main>
+
+  <script>
+    if (new URLSearchParams(window.location.search).get('print') === '1') {
+      window.addEventListener('load', () => setTimeout(() => window.print(), 250));
+    }
+  </script>
+</body>
+</html>
