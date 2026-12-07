@@ -8,7 +8,7 @@ const SITE_CONFIG = {
   phoneDisplay: '+91-9334534984',
   phoneHref: '+919334534984',
   whatsappNumber: '919334534984', // Country code + 10-digit number without '+' or spaces
-  email: 'info@ashutoshinfratech.in',
+  email: 'mr.ashutoshkumar07@gmail.com',
   web3formsAccessKey: 'YOUR_WEB3FORMS_ACCESS_KEY', // Free Gmail notification key from https://web3forms.com/
   googleSheetsWebhookUrl: 'YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL', // Deployed Web App URL from google-apps-script/Code.gs
   registrations: {
@@ -345,7 +345,7 @@ function initInquiryForm() {
     if (!hasWeb3Forms && !hasGoogleSheets) {
       showStatus(
         'info',
-        `<strong>Direct Dispatch Ready:</strong> Configure your Web3Forms Access Key and Google Sheets Web App URL in <code>assets/js/main.js</code> for automatic email + spreadsheet logging. Send your pre-filled inquiry right now via WhatsApp or Email:
+        `<strong>Instant Dispatch Ready:</strong> Your inquiry details are prepared. Click below to send directly via WhatsApp or Email to our desk:
         <div class="status-fallback-actions">
           <a href="${waHref}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-inline">Send via WhatsApp</a>
           <a href="${mailHref}" class="btn btn-navy btn-sm">Send via Email</a>
